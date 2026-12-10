@@ -1,0 +1,1 @@
+"""Water delivery Telegram bot."""

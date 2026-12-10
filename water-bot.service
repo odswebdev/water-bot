@@ -1,0 +1,14 @@
+[Unit]
+Description=Water delivery Telegram bot
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/water-bot
+ExecStart=/opt/water-bot/.venv/bin/python -m app
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/water-bot/.env
+
+[Install]
+WantedBy=multi-user.target
